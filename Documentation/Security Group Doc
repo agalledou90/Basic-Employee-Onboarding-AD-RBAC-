@@ -1,1 +1,10 @@
-
+- Create a text file and save it with the following information:
+- Domain name: NMG.com
+- OUs created: Finance, HR, IT, Operations
+- Security groups created: Finance-Users, HR-Users, IT-Users, Operations-Users
+- Purpose of each OU: 
+. Finance - This department represente the financial auditors, accountants and legal team
+. HR - This department represente the people operations and enablement team.
+. IT - This department represente the helpdesk & security team
+. Operations - This department represente the leadership and Marketing Team
+. Date completed: 12/15/2026
