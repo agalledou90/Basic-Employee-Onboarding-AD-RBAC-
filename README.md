@@ -7,7 +7,7 @@ Jane Cooper reported that she was unable to access HR shared network resources. 
 I accessed Active Directory Users and Computers (ADUC) to investigate and correct Jane Cooper's account configuration. I moved her user account into the correct HR Organizational Unit (OU) and updated her security group membership from the incorrect group to HR-Users. I then reviewed her account settings and verified that she was assigned to the appropriate OU and security group. Finally, I captured screenshots to document the changes and confirm the successful resolution.
 
 ## Video Walkthrough
-[Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
+https://www.loom.com/share/f063520ac71a48c4ad2dca93aab833bb
 
 ## Tools Used
 * Windows Server
