@@ -1,10 +1,12 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
 ## Problem Statement
-Jane Cooper reported that she was unable to access HR shared network resources. Her mapped network drives and desktop policies were different from those of her HR teammates. After investigating the issue in Active Directory, it was discovered that her user account was assigned to the wrong Organizational Unit (OU) and security group. As a result, she was receiving incorrect Group Policy settings and access permissions. The issue required correcting her OU placement and security group membership to restore the appropriate HR access.
+The problem in this project was related to a fictional company called NorthStar Medical Group. They are a fast growing company who delegated their identity Lifecycle workflow to a third-party MSP. In the beginning this was fine. But as they grew the issues began to show. They had NO RBAC policy in place. Users were assigned access 
+AD-HOC. There was No Audit
+trails. And HIPAA Risks.
 
 ## Solution Overview
-I accessed Active Directory Users and Computers (ADUC) to investigate and correct Jane Cooper's account configuration. I moved her user account into the correct HR Organizational Unit (OU) and updated her security group membership from the incorrect group to HR-Users. I then reviewed her account settings and verified that she was assigned to the appropriate OU and security group. Finally, I captured screenshots to document the changes and confirm the successful resolution.
+The solution was to build out a basic employee onboarding pipeline in active directory. I set up the RBAC matrix and ensured users were given access ONLY according to their role. I also simulated a mock ticket where a user was provisioned the incorrect level of access.
 
 ## Video Walkthrough
 https://www.loom.com/share/f063520ac71a48c4ad2dca93aab833bb
